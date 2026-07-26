@@ -1,0 +1,31 @@
+---
+description: Context rules for the Neurofive ML Track internship project
+globs:
+  - "**/*.py"
+  - "**/*.ipynb"
+  - "data/**"
+alwaysApply: false
+---
+
+# Neurofive ML Track — Project Rules
+
+## Project identity
+- Repository: `neurofive-ml-track`
+- Focus (Week 1): Exploratory Data Analysis (EDA) on the Titanic dataset
+- Internship context: Neurofive Solutions
+
+## Layout
+- `data/` — datasets (e.g. `train.csv`)
+- `notebooks/` — analysis notebooks (Week 1: `week1_titanic_eda.ipynb`)
+- `src/` — reusable Python helpers (`eda_utils.py`)
+
+## Coding standards
+- Prefer typed, documented functions in `src/` over notebook-only helpers
+- Import EDA helpers from `src.eda_utils` in notebooks
+- Keep notebooks sectioned with clear Markdown headers
+- Do not commit secrets, `.venv/`, `__pycache__/`, or `.ipynb_checkpoints/`
+
+## Data handling
+- Load CSVs via `load_data()` when possible
+- Report missingness with counts and percentages
+- Separate numerical vs categorical features before modeling notes
