@@ -11,17 +11,17 @@ alwaysApply: false
 
 ## Project identity
 - Repository: `neurofive-ml-track`
-- Focus (Week 1): Exploratory Data Analysis (EDA) on the Titanic dataset
+- Focus: Week 1 EDA + Week 2 cleaning & visualization on the Titanic dataset
 - Internship context: Neurofive Solutions
 
 ## Layout
-- `data/` — datasets (e.g. `train.csv`)
-- `notebooks/` — analysis notebooks (Week 1: `week1_titanic_eda.ipynb`)
-- `src/` — reusable Python helpers (`eda_utils.py`)
+- `data/` — datasets (`train.csv`, `cleaned_titanic.csv`)
+- `notebooks/` — analysis notebooks (`week1_titanic_eda.ipynb`, `week2_clean_and_visualize.ipynb`)
+- `src/` — reusable helpers (`eda_utils.py`, `visualization_utils.py`)
 
 ## Coding standards
 - Prefer typed, documented functions in `src/` over notebook-only helpers
-- Import EDA helpers from `src.eda_utils` in notebooks
+- Import helpers from `src.eda_utils` / `src.visualization_utils` in notebooks
 - Keep notebooks sectioned with clear Markdown headers
 - Do not commit secrets, `.venv/`, `__pycache__/`, or `.ipynb_checkpoints/`
 
@@ -29,3 +29,4 @@ alwaysApply: false
 - Load CSVs via `load_data()` when possible
 - Report missingness with counts and percentages
 - Separate numerical vs categorical features before modeling notes
+- Week 2 cleaning: Age median by Pclass×Sex, Embarked mode, drop Cabin
